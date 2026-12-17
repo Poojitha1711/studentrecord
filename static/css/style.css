@@ -1,0 +1,158 @@
+:root {
+    color-scheme: light;
+    --srm-ink: #1e293b;
+    --srm-muted: #64748b;
+    --srm-navy: #17324d;
+    --srm-blue: #286090;
+    --srm-border: #dce4ed;
+    --srm-surface: #ffffff;
+}
+
+body {
+    color: var(--srm-ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body.bg-light {
+    background: linear-gradient(135deg, #f3f6fb 0%, #e9eff6 100%) fixed !important;
+}
+
+.navbar.bg-primary {
+    background-color: var(--srm-navy) !important;
+    box-shadow: 0 2px 12px rgba(23, 50, 77, 0.16);
+}
+
+.navbar-brand {
+    font-weight: 650;
+    letter-spacing: 0.01em;
+}
+
+.navbar .nav-link {
+    font-weight: 500;
+}
+
+main.container {
+    padding-top: 2rem !important;
+    padding-bottom: 2.5rem !important;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--srm-navy);
+    font-weight: 650;
+}
+
+.text-muted {
+    color: var(--srm-muted) !important;
+}
+
+.btn {
+    border-radius: 0.55rem;
+    font-weight: 600;
+    padding: 0.55rem 1rem;
+}
+
+.btn-sm {
+    border-radius: 0.45rem;
+    padding: 0.35rem 0.65rem;
+}
+
+.btn-primary {
+    background-color: var(--srm-blue);
+    border-color: var(--srm-blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    background-color: var(--srm-navy);
+    border-color: var(--srm-navy);
+}
+
+.btn-outline-primary {
+    border-color: var(--srm-blue);
+    color: var(--srm-blue);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus-visible {
+    background-color: var(--srm-blue);
+    border-color: var(--srm-blue);
+    color: #fff;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--srm-border);
+    border-radius: 0.55rem;
+    min-height: 2.8rem;
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6b9bc4;
+    box-shadow: 0 0 0 0.2rem rgba(40, 96, 144, 0.15);
+}
+
+.form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+.card {
+    background-color: var(--srm-surface);
+    border-radius: 1rem;
+}
+
+.table-responsive {
+    background-color: var(--srm-surface);
+    border: 1px solid var(--srm-border);
+    border-radius: 0.85rem;
+    box-shadow: 0 8px 24px rgba(30, 41, 59, 0.06);
+    overflow: auto;
+}
+
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-striped-bg: #f7f9fc;
+    --bs-table-hover-bg: #eef4fa;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #edf2f7;
+    border-bottom-color: var(--srm-border);
+    color: #334155;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.035em;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    border-color: #e8edf3;
+    vertical-align: middle;
+}
+
+.alert {
+    border-radius: 0.7rem;
+}
+
+footer {
+    border-color: var(--srm-border) !important;
+}
+
+@media (max-width: 575.98px) {
+    main.container {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.75rem !important;
+    }
+
+    .card-body {
+        padding: 1.25rem !important;
+    }
+}
